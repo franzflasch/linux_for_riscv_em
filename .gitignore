@@ -1,0 +1,6 @@
+# Generated build trees
+/busybox-linux/output/
+/busybox-linux/output-rv32-nommu/
+
+# Local OpenCode configuration
+/opencode.json
